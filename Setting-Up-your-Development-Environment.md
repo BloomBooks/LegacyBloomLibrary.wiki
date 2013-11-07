@@ -28,3 +28,7 @@ We're using [karma](http://karma-runner.github.io/0.8/index.html)as a continuous
 npm install -g karma
 
 (You can execute this command from a DOS prompt. -g makes it global so it doesn't matter what your current directory is. I think you need to open the DOS window AFTER installing Node Package Manager, so it will know the addition NPM makes to your path and thus be able to find the command.)
+
+# Working with the repository
+
+This process is very similar to the one for Bloom Desktop. See [BloomDesktop Workflow](https://github.com/BloomBooks/BloomDesktop/wiki/Workflow)
