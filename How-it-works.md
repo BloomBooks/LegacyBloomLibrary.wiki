@@ -25,3 +25,7 @@ Each book picture is an
 With an embedded image. The ui-sref causes the url to change when it is clicked (to browse/detail/X, where X is the ID of the particular book).
 
 modules/detail/DetailModule.js specifies that when the url starts with browse.detail followed by some id (the second colon in url: "/detail/:bookId" makes bookId a property of the current scope with value whatever follows /detail/...todo: why isn't url /browse/detail/:bookId?). Such a url displays a dialog when entered.
+
+# Restful communication with Parse.com
+
+This is implemented in src\BloomLibrary_AngularApp\app\modules\common\services.js, which defines three services, one for authentication (interacts with the User table), one for the books table, and one I haven't figured out yet. The authService contains the magic that identifies our Parse.com account, and adding appropriate information to it when we have authenticated a user.
