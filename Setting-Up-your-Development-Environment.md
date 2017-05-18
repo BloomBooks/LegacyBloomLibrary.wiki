@@ -1,20 +1,17 @@
 The following is just basic web development stuff, nothing special for Bloom here.
 
 # Server
-You need some way to serve up pages to yourself as you develop. A fine option is [Mongoose](https://code.google.com/p/mongoose/downloads/list).
+You need some way to serve up pages to yourself as you develop. A nice option is [lite-server](https://github.com/johnpapa/lite-server). Install it  globally
 
-Pick the Mongoose-X.exe (e.g., Mongoose-4.1.exe) download option.
+    npm install -g lite-server
 
-You will probably want to Unblock Mongoose-X.exe (Bottom of General page in Properties of the file).
+CD into the build directory and start the server there
 
-Put Mongoose-X.exe in some convenient folder. In the folder, create mongoose.conf with contents like the following: (Change C:\dev to the appropriate path to your BloomLibrary root folder):
+    lite-server
 
-    listening_ports 5800
-    document_root C:\dev\BloomLibrary\src\BloomLibrary_AngularApp/app
+Note that it will auto-refresh your pages, but grunt gets nervous building while that is running. So far I've had find luck just doing 
 
-Execute mongoose-X.exe. You should see an icon in your system tray (a tiny greenish animal).
-
-Open http://localhost:5800 in a browser. If all is well it should show the current version of the BloomLibrary UI, currently just a tree of links, Title/Home/Browse.
+    grunt --force
 
 # IDEs
 Use whatever you like. JetBrains has kindly granted an open source license to [WebStorm](http://www.jetbrains.com/webstorm/)for development of Bloom by the core team. Or you can use VS, Eclipse, VIM, whatever.
